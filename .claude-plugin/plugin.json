@@ -1,0 +1,22 @@
+{
+  "name": "laiadesk",
+  "version": "1.0.0",
+  "description": "LaiaDesk desde Claude Code: CRM, tareas, agenda, correo, formularios, campañas, redes e informes de tu empresa, con tus mismos permisos de LaiaDesk.",
+  "author": {
+    "name": "LaiaDesk",
+    "url": "https://laiadesk.com"
+  },
+  "homepage": "https://laiadesk.com",
+  "repository": "https://github.com/LaiaDesk/laiadesk-claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "laiadesk",
+    "crm",
+    "mcp",
+    "ventas",
+    "agenda",
+    "informes"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://app.laiadesk.com/page/privacy-policy"
+}
