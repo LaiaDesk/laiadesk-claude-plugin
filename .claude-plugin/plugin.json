@@ -1,7 +1,7 @@
 {
   "name": "laiadesk",
-  "version": "1.0.0",
-  "description": "LaiaDesk desde Claude Code: CRM, tareas, agenda, correo, formularios, campañas, redes e informes de tu empresa, con tus mismos permisos de LaiaDesk.",
+  "version": "1.1.0",
+  "description": "LaiaDesk desde Claude Code: CRM, tareas, fichaje, agenda, correo, formularios, campañas, redes, web y Google, anuncios, bots y agentes de IA e informes, con tus mismos permisos de LaiaDesk.",
   "author": {
     "name": "LaiaDesk",
     "url": "https://laiadesk.com"

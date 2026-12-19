@@ -1,13 +1,18 @@
 {
   "name": "laiadesk",
-  "owner": { "name": "LaiaDesk", "url": "https://laiadesk.com" },
-  "metadata": { "description": "Plugins oficiales de LaiaDesk para Claude Code" },
+  "owner": {
+    "name": "LaiaDesk",
+    "url": "https://laiadesk.com"
+  },
+  "metadata": {
+    "description": "Plugins oficiales de LaiaDesk para Claude Code"
+  },
   "plugins": [
     {
       "name": "laiadesk",
       "source": "./",
       "description": "LaiaDesk desde Claude Code, con tus permisos de LaiaDesk.",
-      "version": "1.0.0"
+      "version": "1.1.0"
     }
   ]
 }
