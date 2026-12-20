@@ -13,7 +13,7 @@ informes— desde Claude Code, **con tus mismos permisos de LaiaDesk**.
 La primera vez, `/mcp` → **laiadesk** → *Authenticate*: se abre la página de LaiaDesk, entras con tu correo y
 contraseña (y código si tienes verificación en dos pasos) y eliges la empresa. Claude Code nunca ve tu contraseña.
 
-Comandos: `/laiadesk:informe ventas`, `/laiadesk:laiadesk`. O simplemente pide: *«¿cómo van las ventas este mes?»*,
+Comandos: `/laiadesk:informe ventas`, `/laiadesk:configurar` (alta guiada: misión, correo, agenda, formularios, bots, llamadas), `/laiadesk:verificar` (repaso de calidad de misión y entrenamientos), `/laiadesk:laiadesk`. O simplemente pide: *«¿cómo van las ventas este mes?»*,
 *«crea una tarea para revisar el presupuesto de Acme el viernes»*, *«¿qué facturas están vencidas?»*.
 
 ## Otros clientes MCP

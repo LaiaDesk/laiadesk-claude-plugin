@@ -15,10 +15,18 @@ en la empresa que eligió al conectarse. Lo que no puede hacer en la web, tampoc
 - `company_id` no hace falta: el servidor usa la empresa del acceso.
 
 ## Configurar la empresa
-- «¿Qué falta por configurar?» → `diagnostico`. Para cada área, `guia(area)` da las funciones y una receta paso a paso
-  (web y Google, anuncios, conexiones, agentes y bots, tiempo, correo, CRM…). Manual completo: https://mcp.laiadesk.es/manual
-- Conectar Google/Meta/YouTube/X/Search Console: `conectar_cuenta(proveedor)` devuelve un enlace que el usuario abre y
-  autoriza («Permitir»). Nunca pidas contraseñas ni tokens de esas cuentas.
+- «¿Qué falta por configurar?» → `diagnostico` (veredicto por área y cómo resolverlo). «¿Está todo bien entrenado?» →
+  `verificar` (misión, cada bot de WhatsApp, cada agente experto y las llamadas de voz: qué falta y qué se contradice).
+- Alta desde cero, en este orden (receta completa en `guia(cuenta)`): misión (`mision_generar` → `mision_guardar`),
+  correo y calendario (`conectar_cuenta(correo|calendario)`), agenda de reservas (`agenda_crear`), formulario
+  (`formulario_crear` → `form_publish`), bot de WhatsApp (`conectar_cuenta(bot_whatsapp)` →
+  `bot_whatsapp_generar_entrenamiento` → `aprender_propose_training`), llamadas de voz (`laiatel_objetivo_guardar` →
+  `laiatel_entrenamiento_sugerir` → `laiatel_entrenamiento_guardar`, `laiatel_saludo_sugerir`) y `verificar` al final.
+- Las funciones que generan con IA (misión, entrenamientos, formularios, saludos) consumen créditos y NO guardan:
+  enseña la propuesta, ajústala con el usuario y guarda después.
+- Conectar Google/Meta/YouTube/X/Search Console, correo, calendario o dar de alta un bot: `conectar_cuenta(proveedor)`
+  devuelve un enlace que el usuario abre y termina allí. Nunca pidas contraseñas, códigos ni tokens.
+- Manual completo: https://mcp.laiadesk.es/manual
 - Fichaje y cronómetro de tareas: `fichar_entrada`, `fichar_salida`, `cronometro_iniciar(task_id)`, `cronometro_parar`.
 
 ## Cifras e informes
